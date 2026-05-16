@@ -1,0 +1,114 @@
+/* Estilo general de toda la página */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Menú principal */
+#barra_busqueda {
+    background-color: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Enlaces dentro del menú */
+#barra_busqueda a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+    display: inline-block;
+}
+
+/* Sección principal */
+#seccion_h1 {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+/* Título principal */
+h1 {
+    color: darkblue;
+}
+
+/* Clase reutilizable para botones */
+.btn-accion {
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* --- CONTENEDOR PARA ORGANIZAR LAS 4 CAJAS --- */
+.contenedor-cajas {
+    padding: 20px;
+}
+
+/* Tarjetas de información (Base del Modelo de Caja) */
+.carta_informacion {
+    width: 300px;         /* Ancho base */
+    margin: 25px auto;    /* Margen externo para separar y centrar */
+    padding: 25px;        /* Relleno interno */
+    border: 8px solid #333; /* Borde grueso para notar el comportamiento */
+    background-color: white;
+    /* Nota: Se quitó border-radius para apreciar mejor las dimensiones exactas */
+}
+
+/* --- APLICACIÓN DE LOS MODELOS DE CAJA SOLICITADOS --- */
+
+/* Cajas 1 y 3: Se van a inflar (Medirán 366px totales de ancho) */
+.caja-content {
+    box-sizing: content-box;
+    background-color: #ffeb3b; /* Fondo amarillo para identificarlas */
+}
+
+/* Cajas 2 y 4: Mantienen su tamaño (Medirán 300px totales de ancho) */
+.caja-border {
+    box-sizing: border-box;
+    background-color: #00bcd4; /* Fondo cian para identificarlas */
+}
+
+/* Títulos dentro de las tarjetas */
+.carta_informacion h2 {
+    color: #222;
+    margin-top: 0;
+}
+
+/* Párrafos dentro de las tarjetas */
+.carta_informacion p {
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Pequeño texto indicador abajo de cada tarjeta */
+.etiqueta {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #333;
+    margin-top: 15px;
+    text-transform: uppercase;
+}
+
+/* Clase para formularios (se mantiene para las siguientes páginas) */
+.input-formulario {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Footer principal */
+#principal_papi {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
